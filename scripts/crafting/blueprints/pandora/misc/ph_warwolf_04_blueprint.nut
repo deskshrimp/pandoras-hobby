@@ -3,7 +3,7 @@ this.ph_warwolf_04_blueprint <- this.inherit("scripts/crafting/blueprint", {
 	function create()
 	{
 		this.blueprint.create();
-		this.m.ID = "blueprint.ph_warwolf_04;
+		this.m.ID = "blueprint.ph_warwolf_04";
 		this.m.PreviewCraftable = this.new("scripts/items/accessory/wolf_item");
 		this.m.Cost = 200;
 		local ingredients = [
