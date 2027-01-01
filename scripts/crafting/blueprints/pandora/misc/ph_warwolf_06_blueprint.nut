@@ -23,10 +23,16 @@ this.ph_warwolf_06_blueprint <- this.inherit("scripts/crafting/blueprint", {
 	{
 		_stash.add(this.new("scripts/items/accessory/wolf_item"));
 		
-		//chance to also return scraps of the armor
+		//chance to return the armor or scraps
+		local scraps = ::MSU.Class.WeightedContainer([
+                    [50, "unhold_hide_item"],                    
+                    [20, "wardog_heavy_armor_upgrade_item"],
+                ]);                
+				
+		//50% chance to get nothing
 		if(::Math.rand(0,100) < 50)
 		{
-			_stash.add(this.new("scripts/items/misc/unhold_hide_item"));
+			_stash.add(this.new("scripts/items/misc/" + scraps.roll() ));
 		}
 	}
 });
