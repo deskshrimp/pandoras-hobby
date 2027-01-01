@@ -78,7 +78,7 @@ this.ph_follower_steward <- this.inherit("scripts/retinue/ph_follower", {
         num = this.getFlag(key);
         stat = ::World.Statistics.getFlags().getAsInt("PH_ItemsCrafted_Upgrades");
         if(stat > num) this.setFlag(key, stat);
-        xp += (stat - num) * 1;        
+        xp += (stat - num) * 1;
 
         key = "Num_Food";
         num = this.getFlag(key);

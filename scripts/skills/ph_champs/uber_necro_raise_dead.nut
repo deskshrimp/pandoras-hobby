@@ -59,10 +59,10 @@ this.uber_necro_raise_dead <- this.inherit("scripts/skills/skill", {
 		];
 
 		this.m.Scripts = ::MSU.Class.WeightedContainer([
-			[20, "scripts/entity/tactical/zombie"],
-			[40, "scripts/entity/tactical/zombie_yeoman"],
-			[30, "scripts/entity/tactical/zombie_nomad"],
-			[10, "scripts/entity/tactical/zombie_knight_bodyguard"],
+			[20, "scripts/entity/tactical/enemies/zombie"],
+			[40, "scripts/entity/tactical/enemies/zombie_yeoman"],
+			[30, "scripts/entity/tactical/enemies/zombie_nomad"],
+			[10, "scripts/entity/tactical/enemies/zombie_knight_bodyguard"],
 		]);
 	}
 
